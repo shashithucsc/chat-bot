@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Main container for the chat application -->
+    <div class="chat-container">
+        <!-- Header section with title -->
+        <div class="chat-header">
+            <h1>🤖 Gemini Chatbot</h1>
+            <p>Powered by Google's Gemini AI</p>
+        </div>
+        
+        <!-- Message display area where chat history appears -->
+        <div class="chat-messages" id="chatMessages">
+            <!-- Welcome message -->
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p>Hello! I'm your AI assistant powered by Gemini. How can I help you today?</p>
+                </div>
+                <div class="message-timestamp">Just now</div>
+            </div>
+        </div>
+        
+        <!-- Input section with message input and send button -->
+        <div class="chat-input-container">
+            <div class="input-wrapper">
+                <!-- Text input field for user messages -->
+                <input 
+                    type="text" 
+                    id="messageInput" 
+                    placeholder="Type your message here..." 
+                    maxlength="1000"
+                >
+                <!-- Send button to submit the message -->
+                <button id="sendButton" class="send-button">
+                    <span>Send</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <!-- Character counter -->
+            <div class="char-counter">
+                <span id="charCount">0</span>/1000
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading indicator (hidden by default) -->
+    <div class="loading-indicator" id="loadingIndicator">
+        <div class="loading-spinner"></div>
+        <p>AI is thinking...</p>
+    </div>
+
+    <!-- JavaScript file for handling chat functionality -->
+    <script src="/static/script.js"></script>
+</body>
+</html>
